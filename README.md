@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/arsenal.svg" width="100%" alt="Arsenal: Python, C/C++, LaTeX, ArduPilot, Pixhawk, Pandas">
+  <img src="assets/arsenal.svg" width="100%" alt="Arsenal: Python, C/C++, LaTeX, ArduPilot, Pixhawk, MATLAB">
 </p>
 
 <p align="center">

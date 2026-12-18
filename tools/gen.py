@@ -31,7 +31,7 @@ CARDS = [
 ]
 
 ARSENAL = [("PY", "PYTHON"), ("C++", "C / C++"), ("TEX", "LATEX"),
-           ("AP", "ARDUPILOT"), ("PX", "PIXHAWK"), ("PD", "PANDAS")]
+           ("AP", "ARDUPILOT"), ("PX", "PIXHAWK"), ("M", "MATLAB")]
 
 LOG = [
     ("01", "TCC 2", "Trajetórias energeticamente eficientes", "EM ANDAMENTO · FEV/2027"),
