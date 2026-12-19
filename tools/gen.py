@@ -18,8 +18,7 @@ GREEN = "#62e07c"
 
 # ---------------------------------------------------------------- textos
 NAME = ("ARTHUR", "KLEBER")
-TAGLINE = ("e as", "ROTAS DE ENERGIA")
-COURSE = "ENG. DE CONTROLE E AUTOMAÇÃO  ·  UNIFEI ITABIRA"
+COURSE = "ENG. DE CONTROLE E AUTOMAÇÃO"
 TAGS = "DRONES  ·  CONTROLE PID  ·  TRAJETÓRIAS  ·  DATA SCIENCE"
 
 CARDS = [
@@ -444,14 +443,10 @@ def header():
     s.append(textures(W, H, 0, .14))
     tx = 840
     s.append(f'<g filter="url(#drop)">')
-    s.append(big_text(tx, 92, COURSE, 25, fill=YELLOW, sw=5, maxw=600, extra='letter-spacing="1"'))
-    s.append(big_text(tx, 205, NAME[0], 112, maxw=560, extra='letter-spacing="2"'))
-    s.append(big_text(tx, 312, NAME[1], 112, maxw=560, extra='letter-spacing="2"'))
-    s.append(f'<text x="{tx}" y="345" font-family="{FONT}" font-size="28" fill="#fff" font-style="italic" '
-             f'stroke="{INK}" stroke-width="5" paint-order="stroke" text-anchor="middle">{esc(TAGLINE[0])}</text>')
-    s.append(f'<g filter="url(#brush)" transform="translate({tx},402) skewX(-12)">'
-             + big_text(0, 0, TAGLINE[1], 66, fill="#e8452c", sw=11, maxw=560) + "</g>")
-    s.append(big_text(tx, 446, TAGS, 21, fill="#d6e3e6", sw=4, maxw=560, extra='letter-spacing="1"'))
+    s.append(big_text(tx, 118, COURSE, 28, fill=YELLOW, sw=5, maxw=600, extra='letter-spacing="1"'))
+    s.append(big_text(tx, 245, NAME[0], 124, maxw=560, extra='letter-spacing="2"'))
+    s.append(big_text(tx, 364, NAME[1], 124, maxw=560, extra='letter-spacing="2"'))
+    s.append(big_text(tx, 420, TAGS, 23, fill="#d6e3e6", sw=4, maxw=560, extra='letter-spacing="1"'))
     s.append("</g>")
     s.append(f'<rect width="{W}" height="{H}" rx="22" fill="none" stroke="{INK}" stroke-width="8"/></g></svg>')
     write("profile.svg", "".join(s))

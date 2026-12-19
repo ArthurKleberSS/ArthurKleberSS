@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile.svg" width="100%" alt="Arthur Kleber e as Rotas de Energia: Engenharia de Controle e Automação, UNIFEI Itabira">
+  <img src="assets/profile.svg" width="100%" alt="Arthur Kleber: Engenharia de Controle e Automação">
 </p>
 
 <p align="center">
