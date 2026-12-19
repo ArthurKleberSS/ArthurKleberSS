@@ -23,13 +23,11 @@ TAGS = "DRONES  ·  CONTROLE PID  ·  TRAJETÓRIAS  ·  DATA SCIENCE"
 
 CARDS = [
     # arquivo, desenho, título, conectivo, subtítulo, nº, status
-    ("project-01", "drone", "SKYROUTE", "e a", "FROTA DE BAIXA ENERGIA", "01", "EM CONSTRUÇÃO"),
-    ("project-02", "tablet", "TRAJETÓRIA", "e o", "VOO EFICIENTE", "02", "TCC · EM ANDAMENTO"),
-    ("project-03", "battery", "SINTONIA PID", "e o", "CRITÉRIO ENERGÉTICO", "03", "TCC · PESQUISA"),
-    ("project-04", "crate", "DATA SCIENCE", "e o", "LABORATÓRIO DE DADOS", "04", "ARQUIVO"),
+   ("project-01", "tablet", "TRAJETÓRIA", "e o", "VOO EFICIENTE", "01", "TCC · EM ANDAMENTO"),
+   ("project-02", "crate", "DATA SCIENCE", "e o", "LABORATÓRIO DE DADOS", "02", "ARQUIVO"),
 ]
 
-ARSENAL = [("PY", "PYTHON"), ("C++", "C / C++"), ("TEX", "LATEX"),
+ARSENAL = [("PY", "PYTHON"), ("C++", "C / C++"),
            ("AP", "ARDUPILOT"), ("PX", "PIXHAWK"), ("M", "MATLAB")]
 
 LOG = [
@@ -420,7 +418,7 @@ def card(fname, kind, title, conj, sub, num, status, seed):
     s.append(f'<text x="300" y="574" font-family="{FONT}" font-size="15" fill="{YELLOW}" stroke="{INK}" '
              f'stroke-width="3.5" paint-order="stroke" text-anchor="end" letter-spacing="1">ARTHUR KLEBER</text>')
     s.append(f'<text x="308" y="575" font-family="{FONT}" font-size="20" fill="#fff" stroke="{INK}" '
-             f'stroke-width="4" paint-order="stroke" letter-spacing="1">MISSÃO {num}</text>')
+             f'stroke-width="4" paint-order="stroke" letter-spacing="1">PROJETO {num}</text>')
     s.append("</g>")
     s.append(f'<rect width="{W}" height="{H}" rx="22" fill="none" stroke="{INK}" stroke-width="6"/></g></svg>')
     write(fname, "".join(s))
@@ -474,7 +472,7 @@ def arsenal():
     s.append(f'<g filter="url(#brush)" transform="translate(40,66) skewX(-10)">'
              + big_text(0, 0, "ARSENAL", 50, anchor="start", extra='letter-spacing="2"') + "</g>")
     s.append(f'<text x="1160" y="62" font-family="{FONT}" font-size="20" fill="{YELLOW}" text-anchor="end" letter-spacing="1">LINGUAGENS · FERRAMENTAS · HARDWARE</text>')
-    tw, gap, x0, y0, th = 172, 16, 40, 92, 178
+    gap, x0, y0, th = 16, 40, 92, 178; tw = (1120 - gap * (len(ARSENAL) - 1)) / len(ARSENAL)
     for i, (ab, lab) in enumerate(ARSENAL):
         x = x0 + i * (tw + gap)
         s.append(f'<g transform="translate({x},{y0})"><rect width="{tw}" height="{th}" rx="14" fill="url(#bg)" stroke="{INK}" stroke-width="5"/>'
@@ -516,7 +514,6 @@ def write(name, text):
 if __name__ == "__main__":
     header()
     arsenal()
-    section("missions.svg", "MISSÕES", 51)
+    section("projects.svg", "PROJETOS", 51)
     for i, c in enumerate(CARDS):
         card(c[0] + ".svg", *c[1:], seed=11 + i * 7)
-    mission_log()
